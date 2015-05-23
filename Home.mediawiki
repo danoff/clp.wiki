@@ -1,0 +1,28 @@
+[[category:== Relevant Documents ==
+* [http://en.wikiversity.org/wiki/File:How-to_Upload_a_Lesson_Plan_to_Wikiversity.pdf File:How-to Upload a Lesson Plan to Wikiversity.pdf]
+
+== Courses ==
+* P2PU Cycle 4: [http://p2pu.org/general/collaborative-lesson-planning-0 Collaborative Lesson Planning] 
+* P2PU Cycle 3: [http://www.p2pu.org/general/collaborative-lesson-planning Collaborative Lesson Planning]
+
+== Speeches ==
+* Wikimania 2010: [http://en.wikiversity.org/w/index.php?title=User:Charles_Jeffrey_Danoff/Collaborative_Lesson_Planning&oldid=601709 Collaborative Lesson Planning]
+
+== Also ==
+* 2011 Exhibition at the Interactive Show
+* 2013 InService at The COC
+
+==to-do==
+* develop some sort of emacs "package manager" for curriculums? K-12 lesson plans, syllabi, textbooks, etc., all hosted on github and easily downloadable by any administrator or teacher
+** school could then re-mix whatever materials they needed to suit their pedagogical and student needs, and release then update the "package" with all of their additions
+* create a standard lesson plan so that all teachers can use each oterh's stuff and get a context of what they're seeing, sort of like measurements in a recipe (Cf. Clay Shirky's "Cognitive Surplus).
+** [[Editing Reviewing My Semester with the FUN WITH ENGLISH 7A & 8A Textbooks/Lesson Plan Mold|one attempt]]
+* write an article about CLP summarizing the process, before the next cycle of courses
+** find collaborators amongst people who are involved already
+* develop this enough to get it Wikipedia ready
+* start a CLP GNU mailing list?
+* read:
+** Collaborative Lesson Plans. by: Henrico County Public Schools, Glen Allen, VA. Virginia Vocational Curriculum and Resource Center. http://www.citeulike.org/user/rodreference/article/6744262
+**On-line collaborative lesson planning: an experiment in teacher education
+ http://portal.acm.org/citation.cfm?id=263106.263111
+[[category:teaching]]
